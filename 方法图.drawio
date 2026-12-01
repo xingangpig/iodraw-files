@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="WvOnEFb-1Pj6REPphI35">
+    <mxGraphModel dx="908" dy="619" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="7f25O4fQsHi66qO5NoAn-1" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=none;rotation=90;strokeWidth=2;verticalAlign=middle;align=center;convertToSvg=0;svgWhiteSpace=wrap;autosizeText=0;fontSize=14;textDirection=ltr;horizontal=0;" value="image encoder" vertex="1">
+          <mxGeometry height="70" width="130" x="240" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="7f25O4fQsHi66qO5NoAn-2" parent="1" style="shape=trapezoid;perimeter=trapezoidPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=none;rotation=90;strokeWidth=2;rounded=0;shadow=0;multiple=0;textDirection=ltr;fontSize=14;horizontal=0;" value="ST encoder" vertex="1">
+          <mxGeometry height="70" width="130" x="240" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="7f25O4fQsHi66qO5NoAn-3" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;width=14;endSize=10;endWidth=24;fillColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="165" as="sourcePoint" />
+            <mxPoint x="420" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7f25O4fQsHi66qO5NoAn-4" edge="1" parent="1" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;width=14;endSize=10;endWidth=24;fillColor=default;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="360" y="345" as="sourcePoint" />
+            <mxPoint x="420" y="345" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
